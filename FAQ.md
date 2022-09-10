@@ -22,7 +22,7 @@ For an example
 The core is open to be extended by anyone, since its OSS.
 
 ## What level of technical expertise is required to work with it? Does one simply need a smartphone or developer background?
-Developers need some level of understanding about how peer to peer stack works which is very simple.
+Developers need some level of understanding about how nostr stack works which is very simple. check [Nostr](https://github.com/nostr-protocol/nips)
 
 ## What does/could it replace? Fb/medium/youtube/twitter/godaddy?
 It can replace twitter and facebook and youtube !
