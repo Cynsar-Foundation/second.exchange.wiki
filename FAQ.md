@@ -1,5 +1,5 @@
 ## What is sec.exchange?
-Second exchange is an experimental social media service that lets anyone, anywhere in the world to create content. Second Exchange uses peer-to-peer technology to operate with no central authority, Second Exchange Core is the name of open source software which enables the use of this service.
+Second exchange is an experimental social media service that lets anyone, anywhere in the world to create content. Second Exchange uses nostrl technology to operate with no central authority, Second Exchange Core is the name of open source software which enables the use of this service.
 Why is it needed?
 The current social media platform are centralised in nature and accrue all the benefits of the user data not only that on top of this they sell the user data without their consent. This type of model finances only the buzz the promise of making the world a better places seems to be out of place. Hence a platform that cannot be blocked by a single party and user owns the data.
 
