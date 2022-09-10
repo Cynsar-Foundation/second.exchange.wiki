@@ -43,4 +43,4 @@ The core project should be ideally free to use, ecosystem should blend and find 
 No no no no, please
 
 ## Is there a demo to review functionality and interfacing?
-Yeah link (need to be provided)
+https://second.exchange
